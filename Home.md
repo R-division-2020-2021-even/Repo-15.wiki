@@ -1,2 +1,3 @@
 Welcome to the Repo-15 wiki!
-# GAME MACHINE
+# TEAM 15
+GAME MACHINE
