@@ -21,6 +21,6 @@
 |  17 |Chess-pieces          |Wood with metal base|    3cm in height and 1cm in width                           |   32    |
 |  18 |Servo Screw           |-             |2*9/16                               |   10    |
 |  19 |Wood Screw            |-             |TYPE-5 (1/16")                       |   15    |
-|  20 |Component wires       |-             |Multi-colored[Male-Male],[Female-Female],[Male-Female]|40+40+40=120|
+|  20 |Component/Jumper wires       |-             |Multi-colored[Male-Male],[Female-Female],[Male-Female]|40+40+40=120|
 |21| Electromagnet |- | 5V, 50N (25mm in lenght and 50mm in height | 1 |
 |22|Pulley|Light weight steel| 2cm in diameter and 25gm in weight|2|
